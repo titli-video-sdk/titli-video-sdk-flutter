@@ -1,0 +1,13 @@
+Titli Video SDK for Flutter
+Copyright (c) 2026 Titli Video SDK. All rights reserved. See LICENSE.
+
+This package depends on third-party open-source software, installed from pub.dev:
+
+LiveKit Flutter SDK (livekit_client)
+  Copyright LiveKit, Inc.
+  Licensed under the Apache License, Version 2.0
+  https://github.com/livekit/client-sdk-flutter
+  https://www.apache.org/licenses/LICENSE-2.0
+
+  livekit_client in turn depends on flutter_webrtc (MIT) and WebRTC (BSD-3-Clause).
+  Their notices ship with those packages.

@@ -1,0 +1,17 @@
+name: titli_video_sdk_example
+description: Example app for the Titli Video SDK.
+publish_to: none
+version: 0.2.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  titli_video_sdk:
+    path: ../
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true

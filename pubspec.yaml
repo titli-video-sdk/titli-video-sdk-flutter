@@ -1,0 +1,35 @@
+name: titli_video_sdk
+description: >-
+  Titli Video SDK for Flutter. Metered 1:1 audio and video calls, Live Hosts, live stream viewing
+  and gifts in your app.
+version: 0.2.0
+
+homepage: https://videosdk.titliapp.com
+repository: https://github.com/titli-video-sdk/titli-video-sdk-flutter
+issue_tracker: https://github.com/titli-video-sdk/titli-video-sdk-flutter/issues
+documentation: https://videosdk.titliapp.com/docs/quickstart
+topics:
+  - video-call
+  - audio-call
+  - webrtc
+  - livestream
+  - voip
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  livekit_client: ^2.13.0
+  # Quick mode: package:http and package:web already come with livekit_client.
+  http: ^1.2.0
+  web: ^1.0.0
+  # Quick mode: the Android package name + signing certificate and the iOS bundle ID for X-Titli-App(-Cert).
+  package_info_plus: ">=8.0.0 <11.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
